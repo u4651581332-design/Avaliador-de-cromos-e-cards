@@ -1,0 +1,1 @@
+# Avaliador-de-cromos-e-cards
